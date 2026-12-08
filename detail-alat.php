@@ -17,6 +17,16 @@ $stmt = $conn->prepare("SELECT id_alat, nama_alat, jumlah, kondisi, status FROM 
 $stmt->bind_param("i", $id_alat);
 $stmt->execute();
 $alat = $stmt->get_result()->fetch_assoc();
+// Pemetaan gambar berdasarkan nama alat
+$gambar_alat = [
+    "smart tv" => "smart-tv.jpg",
+    "proyektor portabel" => "proyektor.jpg",
+    "laptop" => "laptop.jpg",
+    "kabel rol" => "kabel-rol.jpg"
+];
+
+$nama_alat_key = strtolower(trim($alat["nama_alat"] ?? ""));
+$file_gambar = $gambar_alat[$nama_alat_key] ?? "default.jpg";
 
 // Ambil daftar waktu mulai & waktu selesai langsung dari tabel jadwal
 $opsi_waktu = [];
@@ -111,8 +121,13 @@ if ($alat && $cek_dikirim) {
     <div class="row g-4 mb-4 align-items-center">
         <div class="col-12 col-lg-5">
             <div class="card border rounded-4 bg-white shadow-sm">
-                <div class="bg-light rounded-4 d-flex align-items-center justify-content-center py-5 m-3">
-                    <i class="bi bi-box-seam text-secondary display-3"></i>
+                <div class="bg-light rounded-4 overflow-hidden m-3">
+                    <img
+                        src="assets/images/alat/<?= e($file_gambar) ?>"
+                        alt="<?= e($alat["nama_alat"]) ?>"
+                        class="w-100"
+                        style="height: 300px; object-fit: contain;"
+                    >
                 </div>
             </div>
         </div>
