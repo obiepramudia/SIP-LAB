@@ -3,7 +3,7 @@
 
 SIP-LAB merupakan aplikasi berbasis web yang dikembangkan untuk membantu proses pengelolaan peminjaman alat pembelajaran di lingkungan sekolah. Sistem ini dirancang untuk mempermudah siswa dalam melihat ketersediaan alat dan mengajukan peminjaman, serta membantu pengelola dalam mengelola data alat, peminjaman, dan pengembalian.
 
-Proyek ini dikembangkan sebagai bagian dari tugas perkuliahan Program Studi Pendidikan Teknologi Informasi, Universitas Lampung.
+Proyek ini dikembangkan sebagai bagian dari tugas perkuliahan matakuliah administrasi digital Program Studi Pendidikan Teknologi Informasi, Universitas Lampung.
 
 ## 📌 Fitur Utama
 
@@ -37,31 +37,6 @@ Proyek ini dikembangkan sebagai bagian dari tugas perkuliahan Program Studi Pend
 | XAMPP | Server lokal untuk menjalankan aplikasi |
 | Figma | Perancangan UI/UX |
 
-## 📂 Struktur Proyek
-
-```text
-sip_lab/
-│
-├── assets/
-│   ├── bootstrap/
-│   │   ├── css/
-│   │   └── js/
-│   ├── css/
-│   ├── js/
-│   └── images/
-│
-├── index.php
-├── dashboard.php
-├── daftar-alat.php
-├── peminjaman-saya.php
-├── proses-peminjaman.php
-├── auth.php
-├── koneksi.php
-│
-└── README.md
-```
-
-*Struktur direktori dapat disesuaikan dengan susunan file terbaru dalam repository.*
 
 ## ⚙️ Instalasi dan Menjalankan Proyek
 
@@ -136,7 +111,12 @@ Pengembangan SIP-LAB bertujuan untuk:
 
 ## 👨‍💻 Pengembang
 
-**Obie Pramudia**  
+**KELOMPOK 2**
+**1. OBIE PRAMUDIA
+  2. AZZA FAHMIATURROHMAH
+  3. ANABELLA THALETY RIZKY
+  4. RADITIA SAPUTRA**
+  
 Program Studi Pendidikan Teknologi Informasi  
 Fakultas Keguruan dan Ilmu Pendidikan  
 Universitas Lampung
